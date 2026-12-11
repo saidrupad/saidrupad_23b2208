@@ -4,9 +4,13 @@ A streaming voice assistant that sees through the webcam and talks back. The bro
 
 By default the whole stack runs **locally on the CPU** with no API keys. Cloud LLMs (OpenAI-compatible or Anthropic) can be switched on with environment variables.
 
-- Architecture: [docs/architecture.md](docs/architecture.md)
-- Technical report (method, results, limitations): [docs/Technical_Report.pdf](docs/Technical_Report.pdf)
-- Raw benchmark results: [benchmarks/results/](benchmarks/results/), summarised in [SUMMARY.md](benchmarks/results/SUMMARY.md)
+| | |
+|---|---|
+| **GitHub repository** | https://github.com/saidrupad/saidrupad_23b2208 |
+| **Demo video** | [demo/demo_video.mp4](demo/demo_video.mp4): a screen recording of the app running locally (camera, voice conversation, latency panel). It is in the submission archive; it is not stored in the GitHub repository. |
+| **Technical report** | [docs/Technical_Report.pdf](docs/Technical_Report.pdf): architecture, method, measured results for each phase, limitations, reproduction |
+| **Architecture** | [docs/architecture.md](docs/architecture.md) |
+| **Benchmark results** | [benchmarks/results/](benchmarks/results/), summarised in [SUMMARY.md](benchmarks/results/SUMMARY.md) |
 
 ## Measured results (Intel i5-1235U laptop, CPU only, local models)
 
@@ -74,7 +78,7 @@ Then start the server:
 .venv/bin/python -m uvicorn backend.app.main:app --host 127.0.0.1 --port 8000     # Windows: .venv\Scripts\python
 ```
 
-Open http://127.0.0.1:8000. Models load in the background in about 20–40 s, and `GET /api/health` reports `"status":"ready"` once they are loaded. Click **Start**, allow the camera and microphone, and speak.
+Open http://127.0.0.1:8000. Models load in the background in about 20–40 s, and `GET /api/health` reports `"status":"ready"` once they are loaded. Click **Start camera** and **Start mic**, allow access when the browser asks, and speak.
 
 ### Manual steps
 

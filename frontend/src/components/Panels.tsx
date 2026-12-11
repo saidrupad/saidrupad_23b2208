@@ -27,7 +27,9 @@ export interface BargeRow { turnId: number; onsetToCancel: number; detect: numbe
 // ---------------------------------------------------------------------------------------------
 export function Transcript({ items, partial, speaking }: { items: ChatItem[]; partial: string; speaking: boolean }) {
   const end = useRef<HTMLDivElement>(null);
-  useEffect(() => end.current?.scrollIntoView({ block: "end" }), [items, partial]);
+  useEffect(() => {
+    end.current?.scrollIntoView({ block: "end" });
+  }, [items, partial]);
   return (
     <div className="transcript">
       {items.length === 0 && !partial && (

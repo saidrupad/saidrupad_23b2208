@@ -20,3 +20,5 @@ benchmarks/results/e2e_server.log
 *.log
 dist/
 release/
+# demo recording ships in the submission archive only
+demo/*.mp4
