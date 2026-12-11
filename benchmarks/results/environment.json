@@ -1,0 +1,19 @@
+{
+ "os": "Windows 11 (10.0.26300)",
+ "cpu": "12th Gen Intel(R) Core(TM) i5-1235U",
+ "logical_cpus": 12,
+ "ram_gb": 15.7,
+ "gpu": "none used (CPU-only inference)",
+ "python": "3.12.4",
+ "packages": {
+  "onnxruntime": "1.32.0",
+  "onnxruntime-genai": "0.20.0",
+  "sherpa-onnx": "1.12.40",
+  "fastapi": "0.167.0",
+  "uvicorn": "0.56.0",
+  "numpy": "2.5.5",
+  "opencv-python-headless": "5.1.0.95",
+  "transformers": "5.27.0",
+  "websockets": "17.4"
+ }
+}

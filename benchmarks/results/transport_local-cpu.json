@@ -1,0 +1,73 @@
+{
+ "timestamp": "2026-12-11 21:24:51",
+ "scenarios": [
+  {
+   "scenario": "baseline",
+   "utterances": 4,
+   "speech_end_events": 4,
+   "transcripts": 4,
+   "frames_sent": 409,
+   "frames_dropped": 0,
+   "server_frames": 409,
+   "server_gaps": 0,
+   "frame_accounting_ok": true,
+   "ping_rtt_ms": 2.086399793624878,
+   "ok": true
+  },
+  {
+   "scenario": "jitter",
+   "utterances": 4,
+   "speech_end_events": 4,
+   "transcripts": 4,
+   "frames_sent": 409,
+   "frames_dropped": 0,
+   "server_frames": 409,
+   "server_gaps": 0,
+   "frame_accounting_ok": true,
+   "ping_rtt_ms": 2.248600125312805,
+   "ok": true
+  },
+  {
+   "scenario": "loss_2pct",
+   "utterances": 4,
+   "speech_end_events": 4,
+   "transcripts": 4,
+   "frames_sent": 400,
+   "frames_dropped": 9,
+   "server_frames": 400,
+   "server_gaps": 9,
+   "frame_accounting_ok": true,
+   "ping_rtt_ms": 1.145300030708313,
+   "ok": true
+  },
+  {
+   "scenario": "malformed",
+   "malformed_sent": 10,
+   "ignorable_sent": 4,
+   "connection_alive": true,
+   "ping_rtt_ms": 0.8411998748779297,
+   "protocol_errors_counted": 10,
+   "speech_end_after_garbage": 1,
+   "ok": true
+  },
+  {
+   "scenario": "reconnect",
+   "reconnect_to_ready_ms": 3.3,
+   "speech_end_events": 2,
+   "assistant_turns": 2,
+   "health_after": "ready",
+   "ok": true
+  },
+  {
+   "scenario": "concurrent_2",
+   "utterances_each": 2,
+   "speech_end_a": 2,
+   "speech_end_b": 2,
+   "max_vad_ms_a": 1.536,
+   "max_vad_ms_b": 1.576,
+   "ok": true
+  }
+ ],
+ "passed": 6,
+ "total": 6
+}

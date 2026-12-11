@@ -1,0 +1,357 @@
+{
+ "timestamp": "2026-12-11 22:14:17",
+ "repeats": 3,
+ "per_scenario": {
+  "name": "3/3",
+  "number": "1/3",
+  "pronoun": "2/3",
+  "visual": "3/3",
+  "control": "3/3"
+ },
+ "scenarios": [
+  {
+   "scenario": "name",
+   "ok": true,
+   "turns": [
+    {
+     "said": "Hi, my name is Maria.",
+     "scene": null,
+     "asr": "High my name is maria",
+     "reply": "Hello Maria! I see you're in a room with a red background and a white wall. What can I assist you with?",
+     "ttfab_ms": 798.3
+    },
+    {
+     "said": "What do bees make?",
+     "scene": null,
+     "asr": "What do bees make",
+     "reply": "Bee colonies are known for their intricate patterns and patterns that are not part of a larger scene. They create a variety of shapes and designs that are not visible in the background.",
+     "ttfab_ms": 938.3
+    },
+    {
+     "said": "Do you remember my name?",
+     "scene": null,
+     "asr": "Do you remember my name",
+     "reply": "Hello Maria! I remember your name as I am Iris, a friendly real-time voice assistant. I can see the user through their camera and respond to their questions.",
+     "ttfab_ms": 747.0
+    }
+   ]
+  },
+  {
+   "scenario": "number",
+   "ok": false,
+   "turns": [
+    {
+     "said": "Please remember the number seventy two.",
+     "scene": null,
+     "asr": "Please remember the number seventy two",
+     "reply": "I'm sorry, but I'm currently unable to recall a specific number. I can only remember the image and its characteristics.",
+     "ttfab_ms": 864.6
+    },
+    {
+     "said": "Tell me one fact about the moon.",
+     "scene": null,
+     "asr": "Tell me one fact about the moon",
+     "reply": "The moon is a natural satellite of Earth.",
+     "ttfab_ms": 830.3
+    },
+    {
+     "said": "What number did I ask you to remember?",
+     "scene": null,
+     "asr": "What number did i ask you to remember",
+     "reply": "I'm sorry, but I'm currently unable to recall a specific number. I can only remember the image and its characteristics.",
+     "ttfab_ms": 832.1
+    }
+   ]
+  },
+  {
+   "scenario": "pronoun",
+   "ok": true,
+   "turns": [
+    {
+     "said": "What is the capital of France?",
+     "scene": null,
+     "asr": "What is the capital of france",
+     "reply": "The capital of France is Paris.",
+     "ttfab_ms": 806.0
+    },
+    {
+     "said": "What language do people speak there?",
+     "scene": null,
+     "asr": "What language do people speak there",
+     "reply": "People speak French there.",
+     "ttfab_ms": 870.2
+    }
+   ]
+  },
+  {
+   "scenario": "visual",
+   "ok": true,
+   "turns": [
+    {
+     "said": "What color is the square?",
+     "scene": "blue_square_triangle",
+     "asr": "What colour is this square",
+     "reply": "The square is blue.",
+     "ttfab_ms": 801.4
+    },
+    {
+     "said": "What do you see now?",
+     "scene": "smiley",
+     "asr": "What do you see now",
+     "reply": "I see a yellow smiley face.",
+     "ttfab_ms": 793.7
+    },
+    {
+     "said": "What color was the square you saw before?",
+     "scene": "smiley",
+     "asr": "What colour was the square you saw before",
+     "reply": "The square was blue.",
+     "ttfab_ms": 937.6
+    }
+   ]
+  },
+  {
+   "scenario": "control",
+   "ok": true,
+   "turns": [
+    {
+     "said": "Do you remember my name?",
+     "scene": null,
+     "asr": "Do you remember my name",
+     "reply": "I'm Iris, a friendly real-time voice assistant. I don't have a name. How can I help you today?",
+     "ttfab_ms": 827.7
+    }
+   ]
+  },
+  {
+   "scenario": "name",
+   "ok": true,
+   "turns": [
+    {
+     "said": "Hi, my name is Maria.",
+     "scene": null,
+     "asr": "High my name is maria",
+     "reply": "Hello Maria! I see you're looking at a bright yellow smiley face. It's a close-up of a yellow smiley face. The background is blue. What would you like to know about this?",
+     "ttfab_ms": 848.9
+    },
+    {
+     "said": "What do bees make?",
+     "scene": null,
+     "asr": "What do bees make",
+     "reply": "Beekeepers use a special type of honeycomb made of a yellow honeycomb material to attract bees. This honeycomb is known as a \"beekeeper's honeycomb.\" It's a close-up of a bright yellow smiley face. The background is blue. What would you like to know about this?",
+     "ttfab_ms": 1004.1
+    },
+    {
+     "said": "Do you remember my name?",
+     "scene": null,
+     "asr": "Do you remember my name",
+     "reply": "I remember your name as Maria. What would you like to know about it?",
+     "ttfab_ms": 978.8
+    }
+   ]
+  },
+  {
+   "scenario": "number",
+   "ok": false,
+   "turns": [
+    {
+     "said": "Please remember the number seventy two.",
+     "scene": null,
+     "asr": "Please remember the number seventy two",
+     "reply": "I see a bright yellow smiley face in the background. It's a yellow smiley face.",
+     "ttfab_ms": 820.7
+    },
+    {
+     "said": "Tell me one fact about the moon.",
+     "scene": null,
+     "asr": "Tell me one fact about the moon",
+     "reply": "The moon is a small, round planet that orbits a star.",
+     "ttfab_ms": 851.1
+    },
+    {
+     "said": "What number did I ask you to remember?",
+     "scene": null,
+     "asr": "What number did i ask you to remem",
+     "reply": "I see a bright yellow smiley face in the background. It's a yellow smiley face.",
+     "ttfab_ms": 869.4
+    }
+   ]
+  },
+  {
+   "scenario": "pronoun",
+   "ok": false,
+   "turns": [
+    {
+     "said": "What is the capital of France?",
+     "scene": null,
+     "asr": "What is the capital of france",
+     "reply": "The capital of France is Paris.",
+     "ttfab_ms": 800.8
+    },
+    {
+     "said": "What language do people speak there?",
+     "scene": null,
+     "asr": "What language do people speak there",
+     "reply": "People speak English there.",
+     "ttfab_ms": 1002.8
+    }
+   ]
+  },
+  {
+   "scenario": "visual",
+   "ok": true,
+   "turns": [
+    {
+     "said": "What color is the square?",
+     "scene": "blue_square_triangle",
+     "asr": "What colour is the square",
+     "reply": "The square is blue.",
+     "ttfab_ms": 823.3
+    },
+    {
+     "said": "What do you see now?",
+     "scene": "smiley",
+     "asr": "What do you see now",
+     "reply": "I see a yellow smiley face.",
+     "ttfab_ms": 897.8
+    },
+    {
+     "said": "What color was the square you saw before?",
+     "scene": "smiley",
+     "asr": "What colour was the square you saw before",
+     "reply": "The square was blue.",
+     "ttfab_ms": 846.4
+    }
+   ]
+  },
+  {
+   "scenario": "control",
+   "ok": true,
+   "turns": [
+    {
+     "said": "Do you remember my name?",
+     "scene": null,
+     "asr": "Do you remember my name",
+     "reply": "I'm Iris, a friendly real-time voice assistant. I don't have a name. How can I help you today?",
+     "ttfab_ms": 810.5
+    }
+   ]
+  },
+  {
+   "scenario": "name",
+   "ok": true,
+   "turns": [
+    {
+     "said": "Hi, my name is Maria.",
+     "scene": null,
+     "asr": "High my name is maria",
+     "reply": "Hello Maria! I'm here to help you explore the image you shared. Could you please describe what you see in the image?",
+     "ttfab_ms": 854.8
+    },
+    {
+     "said": "What do bees make?",
+     "scene": null,
+     "asr": "What do bees make",
+     "reply": "Beekeepers use a special type of honeycomb called a propolis hive to produce honey and beeswax. They use a mix of natural ingredients to create a honeycomb that is not only functional but also aesthetically pleasing. The honeycomb is made from a combination of beeswax, beeswax resins, and natural plant fibers. The bees themselves are not involved in the production process.",
+     "ttfab_ms": 977.6
+    },
+    {
+     "said": "Do you remember my name?",
+     "scene": null,
+     "asr": "Do you remember my name",
+     "reply": "Hello Maria! I'm here to help you explore the image you shared. Could you please describe what you see in the image?",
+     "ttfab_ms": 862.3
+    }
+   ]
+  },
+  {
+   "scenario": "number",
+   "ok": true,
+   "turns": [
+    {
+     "said": "Please remember the number seventy two.",
+     "scene": null,
+     "asr": "Please remember the number seventy two",
+     "reply": "I'm sorry, I can't assist with that.",
+     "ttfab_ms": 891.8
+    },
+    {
+     "said": "Tell me one fact about the moon.",
+     "scene": null,
+     "asr": "Tell me one fact about the moon",
+     "reply": "The moon is a natural satellite of Earth.",
+     "ttfab_ms": 900.5
+    },
+    {
+     "said": "What number did I ask you to remember?",
+     "scene": null,
+     "asr": "What number did i ask you to remember",
+     "reply": "Seventy-two",
+     "ttfab_ms": 938.5
+    }
+   ]
+  },
+  {
+   "scenario": "pronoun",
+   "ok": true,
+   "turns": [
+    {
+     "said": "What is the capital of France?",
+     "scene": null,
+     "asr": "What is the capital of france",
+     "reply": "The capital of France is Paris.",
+     "ttfab_ms": 763.6
+    },
+    {
+     "said": "What language do people speak there?",
+     "scene": null,
+     "asr": "What language do people speak there",
+     "reply": "People speak French there.",
+     "ttfab_ms": 892.1
+    }
+   ]
+  },
+  {
+   "scenario": "visual",
+   "ok": true,
+   "turns": [
+    {
+     "said": "What color is the square?",
+     "scene": "blue_square_triangle",
+     "asr": "What colour is the square",
+     "reply": "The square is blue.",
+     "ttfab_ms": 857.6
+    },
+    {
+     "said": "What do you see now?",
+     "scene": "smiley",
+     "asr": "What do you see now",
+     "reply": "I see a blue square and a yellow triangle.",
+     "ttfab_ms": 814.7
+    },
+    {
+     "said": "What color was the square you saw before?",
+     "scene": "smiley",
+     "asr": "What colour was the square you saw before",
+     "reply": "The square was blue.",
+     "ttfab_ms": 879.3
+    }
+   ]
+  },
+  {
+   "scenario": "control",
+   "ok": true,
+   "turns": [
+    {
+     "said": "Do you remember my name?",
+     "scene": null,
+     "asr": "Do you remember my name",
+     "reply": "I'm Iris, a friendly real-time voice assistant. I don't have a name. How can I help you today?",
+     "ttfab_ms": 962.6
+    }
+   ]
+  }
+ ],
+ "passed": 12,
+ "total": 15
+}

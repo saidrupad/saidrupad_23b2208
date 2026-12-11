@@ -1,0 +1,22 @@
+# secrets
+.env
+*.pem
+# environments / caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+node_modules/
+frontend/dist/
+frontend/tests/fixtures/
+# large / generated
+models/
+benchmarks/data/
+benchmarks/results/e2e_turns.jsonl
+benchmarks/results/e2e_server.log
+*.log
+dist/
+release/

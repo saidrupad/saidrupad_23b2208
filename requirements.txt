@@ -1,0 +1,20 @@
+# Runtime dependencies (pinned to the versions the benchmarks were produced with)
+fastapi==0.167.0
+uvicorn[standard]==0.56.0
+pydantic==2.14.4
+pydantic-settings==2.16.4
+numpy==2.5.5
+scipy==1.18.1
+soundfile==0.14.0
+opencv-python-headless==5.1.0.95
+pillow==13.0.0
+onnxruntime==1.32.0
+onnxruntime-genai==0.20.0
+# 1.12.x still bundles the espeak-ng phonemizer required by Piper voices (2.x removed it)
+sherpa-onnx==1.12.40
+transformers==5.27.0
+tokenizers==0.23.3
+huggingface_hub==2.7.0
+httpx==0.29.0
+anthropic==2.20.0
+websockets==17.4

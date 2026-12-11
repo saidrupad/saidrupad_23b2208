@@ -1,0 +1,5 @@
+# Only needed once, to convert Qwen2.5-0.5B-Instruct to an int4 ONNX model (scripts/download_models.py)
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.15.0
+onnx==1.23.2
+onnx-ir==1.2.0
